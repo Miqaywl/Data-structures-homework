@@ -1,0 +1,22 @@
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/bin/Debug/net10.0/MyCustomLinkedList.deps.json
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/bin/Debug/net10.0/MyCustomLinkedList.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/bin/Debug/net10.0/MyCustomLinkedList.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/MyCustomLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/MyCustomLinkedList.AssemblyInfoInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/MyCustomLinkedList.AssemblyInfo.cs
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/MyCustomLinkedList.csproj.CoreCompileInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/MyCustomLinkedList.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/refint/MyCustomLinkedList.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/MyCustomLinkedList.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyCustomLinkedList/obj/Debug/net10.0/ref/MyCustomLinkedList.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\bin\Debug\net10.0\MyCustomLinkedList.deps.json
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\bin\Debug\net10.0\MyCustomLinkedList.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\bin\Debug\net10.0\MyCustomLinkedList.pdb
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\MyCustomLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\MyCustomLinkedList.AssemblyInfoInputs.cache
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\MyCustomLinkedList.AssemblyInfo.cs
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\MyCustomLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\MyCustomLinkedList.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\refint\MyCustomLinkedList.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\MyCustomLinkedList.pdb
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyCustomLinkedList\obj\Debug\net10.0\ref\MyCustomLinkedList.dll

@@ -1,0 +1,40 @@
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyStackUsage
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyStackUsage.deps.json
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyStackUsage.runtimeconfig.json
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyStackUsage.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyStackUsage.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyCustomLinkedList.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyStack.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyStack.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/bin/Debug/net10.0/MyCustomLinkedList.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.csproj.AssemblyReference.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.GeneratedMSBuildEditorConfig.editorconfig
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.AssemblyInfoInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.AssemblyInfo.cs
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.csproj.CoreCompileInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackU.43E765E0.Up2Date
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/refint/MyStackUsage.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/MyStackUsage.genruntimeconfig.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStackUsage/obj/Debug/net10.0/ref/MyStackUsage.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyStackUsage.exe
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyStackUsage.deps.json
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyStackUsage.runtimeconfig.json
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyStackUsage.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyStackUsage.pdb
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyCustomLinkedList.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyStack.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyStack.pdb
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\bin\Debug\net10.0\MyCustomLinkedList.pdb
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.csproj.AssemblyReference.cache
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.AssemblyInfoInputs.cache
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.AssemblyInfo.cs
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.csproj.CoreCompileInputs.cache
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackU.43E765E0.Up2Date
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\refint\MyStackUsage.dll
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.pdb
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\MyStackUsage.genruntimeconfig.cache
+C:\Users\yesem\Downloads\Telegram Desktop\ConsoleApp1\ConsoleApp1\MyStackUsage\obj\Debug\net10.0\ref\MyStackUsage.dll
