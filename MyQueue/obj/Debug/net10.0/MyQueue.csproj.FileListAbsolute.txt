@@ -1,0 +1,15 @@
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/bin/Debug/net10.0/MyQueue.deps.json
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/bin/Debug/net10.0/MyQueue.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/bin/Debug/net10.0/MyQueue.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/bin/Debug/net10.0/MyCustomLinkedList.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/bin/Debug/net10.0/MyCustomLinkedList.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.csproj.AssemblyReference.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.GeneratedMSBuildEditorConfig.editorconfig
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.AssemblyInfoInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.AssemblyInfo.cs
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.csproj.CoreCompileInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.csproj.Up2Date
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/refint/MyQueue.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/MyQueue.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyQueue/obj/Debug/net10.0/ref/MyQueue.dll

@@ -1,0 +1,15 @@
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/bin/Debug/net10.0/MyStack.deps.json
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/bin/Debug/net10.0/MyStack.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/bin/Debug/net10.0/MyStack.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.csproj.AssemblyReference.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.GeneratedMSBuildEditorConfig.editorconfig
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.AssemblyInfoInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.AssemblyInfo.cs
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.csproj.CoreCompileInputs.cache
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.csproj.Up2Date
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/refint/MyStack.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/MyStack.pdb
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/obj/Debug/net10.0/ref/MyStack.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/bin/Debug/net10.0/MyCustomLinkedList.dll
+/Users/armentorunyan/RiderProjects/ConsoleApp1/MyStack/bin/Debug/net10.0/MyCustomLinkedList.pdb
